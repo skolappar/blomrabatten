@@ -73,8 +73,8 @@
       if (ytaOk) return 'Ytan är rätt. Pröva på omkretsen.';
       return 'Målet är ' + talord(u.omkrets) + ' centimeter och ' + talord(u.yta) + ' rutor.';
     }
-    if (u.omkrets) return 'Omkretsen är ' + talord(u.omkrets) + ' centimeter. Pröva igen.';
-    return 'Ytan är ' + talord(u.yta) + ' rutor. Pröva igen.';
+    if (u.omkrets) return 'Omkretsen ska vara ' + talord(u.omkrets) + ' centimeter. Pröva igen.';
+    return 'Ytan ska vara ' + talord(u.yta) + ' rutor. Pröva igen.';
   }
 
   var FRASER = {
